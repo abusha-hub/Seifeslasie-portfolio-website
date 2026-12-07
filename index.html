@@ -28,7 +28,7 @@ nav ul a:hover{border-color:var(--acc);color:var(--acc)}nav ul a.on{background:v
 .hero{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding:72px 0 64px}
 .hero::before{content:"";position:absolute;z-index:-1;inset:-60px -12vw auto;height:640px;background:radial-gradient(540px 340px at 82% 25%,rgba(224,138,86,.30),transparent 70%),radial-gradient(360px 240px at 4% 45%,rgba(180,84,42,.10),transparent 70%)}
 .tag{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:600;color:var(--acc);background:var(--surf);border:1px solid var(--line);padding:7px 15px;border-radius:999px;box-shadow:var(--sh)}.tag i{width:8px;height:8px;border-radius:50%;background:#3c9d5d;box-shadow:0 0 0 4px rgba(60,157,93,.2)}
-.hero h1{font-size:clamp(38px,5.8vw,64px);margin:20px 0 18px}.hero h1 em{font-style:italic;background:linear-gradient(135deg,var(--acc),#e0894f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1{font-size:clamp(34px,4.7vw,56px);margin:20px 0 18px}.hero h1 em{font-style:italic;background:linear-gradient(135deg,var(--acc),#e0894f);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p{color:var(--mute);font-size:18px;max-width:560px;margin:0 0 28px}.cta{display:flex;gap:12px;flex-wrap:wrap}
 .photo{position:relative;max-width:440px;justify-self:center;width:100%}.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 22%;border-radius:230px 230px 26px 26px;display:block;box-shadow:0 30px 60px -24px rgba(36,26,20,.55)}
 .photo::after{content:"";position:absolute;inset:16px -16px -16px 16px;border:2px solid var(--acc);border-radius:230px 230px 26px 26px;z-index:-1;opacity:.5}
@@ -69,24 +69,8 @@ footer{margin-top:76px;padding:30px 0 42px;text-align:center;color:var(--mute);f
 @media(max-width:860px){html{scroll-padding-top:calc(116px + env(safe-area-inset-top,0px))}nav{height:auto;flex-wrap:wrap;padding:10px 0 8px;row-gap:8px}nav ul{order:3;width:100%;overflow-x:auto;white-space:nowrap;gap:10px;padding:2px 2px 8px}nav ul a{padding:10px 16px}
 .hero,.about,.two,.cgrid,.row2{grid-template-columns:1fr}.hero{padding:40px 0 48px;gap:44px}.grid{grid-template-columns:1fr}.masonry{columns:1}.stats{grid-template-columns:repeat(2,1fr)}.band{padding:28px 20px;border-radius:24px}.fl.a{left:-6px}.fl.b{right:-6px}section{padding-top:56px}}
 
-header{background:#1a120d;border-bottom:1px solid rgba(255,255,255,.08)}body::before{background:#1a120d}.logo{color:#f8f1e4}
-nav ul a{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18);color:#f3eadb}nav ul a:hover{border-color:#f0a679;color:#f0a679}nav ul a.on{background:var(--acc);border-color:var(--acc);color:#fff}
-.herobg{position:relative;isolation:isolate;background:#1a120d;color:#f3eadb;padding-bottom:88px;overflow:hidden}
-.herobg::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(620px 440px at 80% 18%,rgba(224,138,86,.30),transparent 70%),radial-gradient(520px 380px at 0% 100%,rgba(180,84,42,.28),transparent 70%)}
-.herobg::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.55;background-image:radial-gradient(rgba(255,255,255,.08) 1px,transparent 1px);background-size:26px 26px}
-.hero::before{display:none}.hero h1{color:#f8f1e4;font-size:clamp(40px,6.4vw,74px)}.hero h1 em{background:linear-gradient(135deg,#f6b184,#e0894f);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:#cdbfae}
-.tag{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#f0a679;box-shadow:none}.hero .btn.ghost{background:transparent;color:#f3eadb;border-color:rgba(255,255,255,.3)}.hero .btn.ghost:hover{border-color:#f0a679;color:#f0a679}
-.photo::before{content:"";position:absolute;inset:-36px;border-radius:50%;background:radial-gradient(circle,rgba(224,138,86,.5),transparent 65%);z-index:-1}.photo img{box-shadow:0 30px 70px -20px rgba(0,0,0,.75)}.photo::after{border-color:#f0a679;opacity:.75}.fl{background:#fffdf9;color:#241a14;border:0}
-.stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-top:3px solid #f0a679;box-shadow:none}.stat b{color:#f0a679}.stat span{color:#cbbdab}
-.marq{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;overflow:hidden;white-space:nowrap;padding:15px 0;font:700 15px/1 Inter,sans-serif;letter-spacing:.05em;text-transform:uppercase}
-.mt{display:inline-flex;gap:34px;padding-right:34px;animation:mq 34s linear infinite}.mt span::after{content:"✦";margin-left:34px;opacity:.7}@keyframes mq{to{transform:translateX(-50%)}}@media(prefers-reduced-motion:reduce){.mt{animation:none}}
-.ic{width:58px;height:58px;border-radius:18px;background:var(--chip);color:var(--acc)}.ic svg{width:28px;height:28px}
-.grid .card:nth-child(1){background:linear-gradient(145deg,var(--acc),var(--acc2));border:0;color:#fff;display:flex;flex-direction:column;justify-content:flex-end}.grid .card:nth-child(1) .ic{background:rgba(255,255,255,.2);color:#fff}.grid .card:nth-child(1) h3{font-size:30px}.grid .card:nth-child(1) p{color:#ffe9dc;font-size:17px}
-@media(min-width:861px){.grid{grid-template-columns:repeat(12,1fr)}.grid .card{grid-column:span 3}.grid .card:nth-child(1){grid-column:span 6;grid-row:span 2}}
-#services,#education{background:var(--chip);padding:84px 0}#services{margin-top:84px}
-#work{background:#1d1510;color:#f3eadb;padding:84px 0 44px;margin-top:84px}#work h2,#work .grp{color:#f8f1e4}#work .lead{color:#cbbdab}#work .eyebrow{color:#f0a679}#work .eyebrow::before{background:#f0a679}
-#education .card{background:var(--surf)}footer{margin-top:0}main>section:last-of-type{padding-bottom:84px}
-.hero h1{font-size:clamp(38px,5.6vw,66px)}@media(min-width:861px){.grid .card:nth-child(n+10){grid-column:span 4}}</style>
+.ic svg{width:26px;height:26px}.ic{color:var(--acc)}
+</style>
 </head>
 <body>
 <header><div class="wrap"><nav>
@@ -100,10 +84,10 @@ nav ul a{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18);col
 <div>
 <span class="tag"><i></i> Available for remote work worldwide</span>
 <h1>AI data trainer, audio transcriber &amp; <em>language expert</em> in Amharic and English</h1>
-<p>As an AI data trainer, I evaluate AI model outputs, write and edit content, and have worked as an Amharic and English copywriter on AI projects. I also work as an audio transcriber, transcribing and proofreading Amharic recordings. In addition, I promote products and brands, I’m available for voice-over work, and I collaborate remotely with clients worldwide. Experience with LILT AI and Canva’s Magic Layers Tech.</p>
+<p>I evaluate AI model outputs, write and edit content, and have worked as an Amharic and English copywriter on AI projects. I also work as an audio transcriber, transcribing and proofreading Amharic recordings. In addition, I promote products and brands, I’m available for voice-over work, and I collaborate remotely with clients worldwide. Experience with LILT AI and Canva’s Magic Layers Tech.</p>
 <div class="cta"><a class="btn" href="#contact">Hire me</a><a class="btn ghost" href="#work">See my work</a></div>
 </div>
-<div class="photo"><img src="photo.webp" alt="Portrait of Seifeslasie Asmamaw Abebe" fetchpriority="high" decoding="async"><div class="fl a">🧠 AI evaluation · Amharic &amp; English</div><div class="fl b">🌍 Remote worldwide</div></div>
+<div class="photo"><img src="photo.webp" alt="Portrait of Seifeslasie Asmamaw Abebe" fetchpriority="high" decoding="async"></div>
 </div>
 <div class="stats">
 <div class="stat"><b>2</b><span>AI platforms: LILT &amp; Canva</span></div>
@@ -111,7 +95,6 @@ nav ul a{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18);col
 <div class="stat"><b>8</b><span>International conferences</span></div>
 <div class="stat"><b>3.89</b><span>MSc GPA, thesis rated Excellent</span></div>
 </div></div></div>
-<div class="marq" aria-hidden="true"><div class="mt"><span>AI Data Training</span><span>Multimodal Evaluation</span><span>Linguistic QA</span><span>Audio Transcription</span><span>Audio Segmentation</span><span>Amharic &amp; English</span><span>Copywriting</span><span>Editing &amp; Proofreading</span><span>Voice-Over</span><span>Remote Worldwide</span><span>AI Data Training</span><span>Multimodal Evaluation</span><span>Linguistic QA</span><span>Audio Transcription</span><span>Audio Segmentation</span><span>Amharic &amp; English</span><span>Copywriting</span><span>Editing &amp; Proofreading</span><span>Voice-Over</span><span>Remote Worldwide</span></div></div>
 <section id="about"><div class="wrap about">
 <div><div class="eyebrow">About</div><h2>Precision with language, rigor from engineering</h2></div>
 <div>
@@ -123,7 +106,7 @@ nav ul a{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18);col
 <section id="services"><div class="wrap">
 <div class="eyebrow">What I do</div><h2>Services</h2><p class="lead">Focused on AI training work, with the editorial skills to back it up.</p>
 <div class="grid">
-<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4"/></svg></div><h3>AI Data Training</h3><p>Model evaluation, data collection, labeling and annotation with consistent, well-documented judgments.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4"/></svg></div><h3>AI Data Training</h3><p>Evaluating model outputs, collecting and labeling data, and annotating it with consistent, well-documented judgments.</p></div>
 <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v3M6 6v11M10 3v18M14 8v7M18 5v13M22 10v3"/></svg></div><h3>Audio Transcription &amp; Segmentation</h3><p>Hands-on experience transcribing Amharic audio recordings and checking them for accuracy.</p></div>
 <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="m9 15 2 2 4-4"/><path d="M14 2v6h6"/></svg></div><h3>Transcript Review &amp; Correction</h3><p>Proofreading transcripts against the audio to fix spelling errors and keep the text accurate.</p></div>
 <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 15a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2zM3 15a2 2 0 0 0 2 2h1v-6H5a2 2 0 0 0-2 2z"/></svg></div><h3>Voice Sample Evaluation</h3><p>Available to listen to voice samples in Amharic and English, choose the best, and give structured feedback.</p></div>
@@ -140,7 +123,7 @@ nav ul a{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18);col
 <section id="experience"><div class="wrap">
 <div class="eyebrow">Experience</div><h2>Where I’ve worked</h2><p class="lead">Recent AI-focused roles, followed by earlier industry experience.</p>
 <div class="tl">
-<div class="it"><h3>Audio Transcription Specialist (Amharic)</h3><div class="when">AI audio data project</div><ul><li>Transcribed Amharic audio recordings and checked each transcript for accuracy.</li><li>Proofread transcripts against the recordings, fixing spelling errors and wording that did not match the audio.</li></ul></div>
+<div class="it"><h3>Audio Transcription Specialist (Amharic)</h3><div class="when">LILT AI · Amharic audio project</div><ul><li>Transcribed Amharic audio recordings and checked each transcript for accuracy.</li><li>Proofread transcripts against the recordings, fixing spelling errors and wording that did not match the audio.</li></ul></div>
 <div class="it"><h3>AI Evaluation &amp; Quality Assurance Specialist</h3><div class="when">Canva · “Magic Layers Tech” Multiple Models Evaluation · 09/2026</div>
 <ul><li>Ran multimodal evaluations and quality scoring for Canva’s AI-assisted design generation models using Label Studio.</li><li>Wrote data-driven technical feedback and scoring justifications for low-performing and edge-case design reconstructions.</li><li>Evaluated generated images and designs in both English and Amharic.</li></ul></div>
 <div class="it"><h3>AI Data Trainer, Data QA &amp; 3rd Party Reviewer</h3><div class="when">LILT AI · 02/2026 – 08/2026</div>
